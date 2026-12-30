@@ -111,7 +111,6 @@ B.Tech – Information Technology
 
 ## 💼 Internship Experience
 
-- **Thiranex** – Full Stack Development Intern
 - **Infosys Springboard** – Virtual Internship 6.0
 
 ---
